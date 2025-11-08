@@ -1,0 +1,1 @@
+Crazy Games 2025 © All Rights Reserved Trademarks Rockstar Denizli 2004 - 2025 
